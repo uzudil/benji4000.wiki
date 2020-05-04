@@ -1,0 +1,30 @@
+The following built-in functions are available for bscript to call:
+
+- `print(string message)` print a message in text mode
+- `input(string prompt)` show a prompt a wait for input. Returns the text entered
+- `len(array or string)` return the length of characters in a string or the length of an array
+- `keys(map)` return the array of keys in a map
+- `substr(string, from, length)` return a part of a string starting at "from" for "length" characters
+- `replace(string, old, new)` return a new string where substring "old" has been replaced with "new"
+- `debug()` print the current status of variables, call stack, etc. in text mode
+- `assert(a, b)` used to fail tests if `a != b`
+- `setVideoMode(int mode)` Set the video mode to 0,1,2 (0=text, 1=hires, 2=color modes)
+- `setPixel(int x, int y, int color)` Set a pixel at x,y to color in graphics modes
+- `random()` return a random number in the range of [0,1)
+- `updateVideo()` update the video hardware. Usually called in the main loop of a game or demo
+- `clearVideo()` fill the entire screen with the current background color
+- `drawLine(int x, int y, int x2, int y2, int color)` draw a line from (x, y) to (x2, y2) with the given color
+- `drawCircle(int x, int y, int radius, int color)` draw a circle at (x, y) with the given radius and color
+- `fillCircle(int x, int y, int radius, int color)` fill a circle with the given color
+- `drawRect(int x, int y, int x2, int y2, int color)` draw a rectange
+- `fillRect(int x, int y, int x2, int y2, int color)` fill a rectange
+- `drawText(int x, int y, int fg, int bg, string text)` Print text at location (x,y) (which is pixels in graphics modes and character coordinates in text modes) with the given foreground and background colors
+- `drawFont(int x, int y, int fg, int bg, int ch)` Print the character "ch" at the given location and colors
+- `scroll(int dx, int dy)` Scroll the screen by dx and dy pixels. Works in text mode also.
+- `trace(message)` Print a message to the command line (not to video)
+- `getTicks()` Return the number of elapsed seconds since the epoch as a floating point number
+- `isKeyDown(int key)` Return true if the given key is currently pressed down
+- `setBackground(color)` Set the default background color
+- `int(float n)` Return the integer part of a number
+- `round(float n)` Return the rounded integer of a number
+- `abs(float n)` Return the absolute value of a number
