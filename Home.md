@@ -4,12 +4,12 @@ The benji4000 is a fictional personal computer from the 1980s. It is programmed 
 
 ## The bscript language
 
-[Language features](LanguageFeatures)
-[Built-in Constants](BuiltinConstants)
-[Built-in Functions](BuiltinFunctions)
+- [Language features](LanguageFeatures)
+- [Built-in Constants](BuiltinConstants)
+- [Built-in Functions](BuiltinFunctions)
 
 ## The benji4000 hardware
 
-[VideoModes](VideoModes)
-[Audio](Audio)
-[Input Handling](InputHandling)
+- [VideoModes](VideoModes)
+- [Audio](Audio)
+- [Input Handling](InputHandling)
