@@ -28,3 +28,11 @@ The following built-in functions are available for bscript to call:
 - `int(float n)` Return the integer part of a number
 - `round(float n)` Return the rounded integer of a number
 - `abs(float n)` Return the absolute value of a number
+- `getFont(int font)` Returns an array of what this character looks like in memory. It's an array of 8 numbers where each one is an 8-bit value representing each pixel in that row.
+- `setFont(int font, []byte rows)` Update the character 'font' with a new value. Allows you to change what the characters look like.
+- `getColor(int color)` Returns an array of 3 rgb values for the color.
+- `setColor(int color, []byte rgb)` Allows you to change one of the 16 colors to a new rgb value
+- `getImage(int x, int y, int x2, int y3)` Get a rectangular section of the screen. Returns an Image object (which is a map.)
+- `drawImage(int x, int y, Image image)` Draw a previously captured image somewhere else.
+- `setSprite(int index, Image[] images)` Create a sprite object from a list of images. Index is 0-7. The images all must be the same size.
+- `drawSprite(int x, int y, int index, int imageIndex)` Move the previously created sprite "index" to location x,y and show the "imageIndex" image from its list of images. Drawing a sprite does not require a clear or update video call. Sprites are draw on top of each other by their index order.
