@@ -21,6 +21,7 @@ The following built-in functions are available for bscript to call:
 - `setVideoMode(int mode)` Set the video mode to 0,1,2 (0=text, 1=hires, 2=color modes)
 - `updateVideo()` update the video hardware. Usually called in the main loop of a game or demo
 - `clearVideo()` fill the entire screen with the current background color
+- `setBackground(color)` Set the default background color
 
 ## Graphics Primitives
 - `setPixel(int x, int y, int color)` Set a pixel at x,y to color in graphics modes
@@ -34,7 +35,6 @@ The following built-in functions are available for bscript to call:
 
 ## Other graphics functions
 - `scroll(int dx, int dy)` Scroll the screen by dx and dy pixels. Works in text mode also.
-- `setBackground(color)` Set the default background color
 - `getFont(int font)` Returns an array of what this character looks like in memory. It's an array of 8 numbers where each one is an 8-bit value representing each pixel in that row.
 - `setFont(int font, []byte rows)` Update the character 'font' with a new value. Allows you to change what the characters look like.
 - `getColor(int color)` Returns an array of 3 rgb values for the color.
