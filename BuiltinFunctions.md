@@ -25,6 +25,7 @@ The following built-in functions are available for bscript to call:
 
 ## Graphics Primitives
 - `setPixel(int x, int y, int color)` Set a pixel at x,y to color in graphics modes
+- `flood(int x, int y, int color)` Flood paint with color starting at x, y
 - `drawLine(int x, int y, int x2, int y2, int color)` draw a line from (x, y) to (x2, y2) with the given color
 - `drawCircle(int x, int y, int radius, int color)` draw a circle at (x, y) with the given radius and color
 - `fillCircle(int x, int y, int radius, int color)` fill a circle with the given color
@@ -42,4 +43,4 @@ The following built-in functions are available for bscript to call:
 - `getImage(int x, int y, int x2, int y3)` Get a rectangular section of the screen. Returns an Image object (which is a map.)
 - `drawImage(int x, int y, Image image)` Draw a previously captured image somewhere else.
 - `setSprite(int index, Image[] images)` Create a sprite object from a list of images. Index is 0-7. The images all must be the same size.
-- `drawSprite(int x, int y, int index, int imageIndex)` Move the previously created sprite "index" to location x,y and show the "imageIndex" image from its list of images. Drawing a sprite does not require a clear or update video call. Sprites are draw on top of each other by their index order.
+- `drawSprite(int x, int y, int index, int imageIndex, int flipX, int flipY)` Move the previously created sprite "index" to location x,y and show the "imageIndex" image from its list of images. Drawing a sprite does not require a clear or update video call. Sprites are draw on top of each other by their index order. FlipX and Y control mirroring the sprite.
