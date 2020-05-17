@@ -53,4 +53,5 @@ The following built-in functions are available for bscript to call:
 - `delBoundingBox(int key, int index)` Remove a bounding box. This only moves its rectangle off-screen, so it doesn't affect other bounding box indexes.
 - `clearBoundingBoxes(int key)` Delete all bounding boxes of this type
 - `checkBoundingBoxes(int key, int x, int y, int x2, int y2)` Check if the rectangle given in the params overlaps any of the bounding boxes of type "key". Returns the index of the overlapped box, or -1 if none are matched.
+- `checkSpriteCollision(int spriteA, int spriteB)` Returns true if the two sprites overlap.
 
