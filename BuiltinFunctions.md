@@ -13,6 +13,8 @@ The following built-in functions are available for bscript to call:
 - `trace(message)` Print a message to the command line (not to video)
 - `getTicks()` Return the number of elapsed seconds since the epoch as a floating point number
 - `isKeyDown(int key)` Return true if the given key is currently pressed down
+- `anyKeyDown()` Return true if any key is pressed
+- `anyNonHelperKeyDown()` Same as above but excludes shift, ctrl, etc. keys
 - `int(float n)` Return the integer part of a number
 - `round(float n)` Return the rounded integer of a number
 - `abs(float n)` Return the absolute value of a number
