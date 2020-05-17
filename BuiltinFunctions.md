@@ -44,3 +44,11 @@ The following built-in functions are available for bscript to call:
 - `drawImage(int x, int y, Image image)` Draw a previously captured image somewhere else.
 - `setSprite(int index, Image[] images)` Create a sprite object from a list of images. Index is 0-7. The images all must be the same size.
 - `drawSprite(int x, int y, int index, int imageIndex, int flipX, int flipY)` Move the previously created sprite "index" to location x,y and show the "imageIndex" image from its list of images. Drawing a sprite does not require a clear or update video call. Sprites are draw on top of each other by their index order. FlipX and Y control mirroring the sprite.
+
+## Collision Detection
+- `addBoundingBox(int key, int x, int y, int x2, int y2)` Create a rectangular bounding area of type "key". Returns the index of the new bounding box.
+- `getBoundingBox(int key, int index)` Get the rectangle of this bounding box: [x, y, x2, y2].
+- `delBoundingBox(int key, int index)` Remove a bounding box. This only moves its rectangle off-screen, so it doesn't affect other bounding box indexes.
+- `clearBoundingBoxes(int key)` Delete all bounding boxes of this type
+- `checkBoundingBoxes(int key, int x, int y, int x2, int y2)` Check if the rectangle given in the params overlaps any of the bounding boxes of type "key". Returns the index of the overlapped box, or -1 if none are matched.
+
