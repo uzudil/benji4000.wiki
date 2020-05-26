@@ -40,6 +40,7 @@ will print `6`.
 # Other built-in commands
 - To delete from an array or map, use `del a[10]`. In this case it would delete the 10th element in the array. The array/map reference can be arbitrarily complex. For example: `del game.enemies()[4].inventory[5]`
 - See the [BuiltinFunctions](BuiltinFunctions) and [BuiltinConstants](BuiltinConstants) pages for more info.
+- `# this is a comment` Comments are allowed anywhere except inside literals (this may change soon.)
 
 # Program execution
 - Code execution starts by running the `main` method.
