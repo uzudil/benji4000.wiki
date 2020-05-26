@@ -6,6 +6,7 @@ BScript is a JavaScript-like language, with similar syntax, scoping rules and cl
 - Arrays: `[1, 'a']` Arrays can contain any other type. To append to an array, add an element to an index past the length of the array.
 - Maps: `{ "a": 1, "b": "c" }` Map keys are always strings. Map elements can be looked up by the `map["a"]` or `map.a` notation.
 - Functions: `x => x + 1` Functions are first-class types.
+- Numerical expressions support the usual arithmetic operations, plus `%` for modulo.
 
 # Constants and variables
 
