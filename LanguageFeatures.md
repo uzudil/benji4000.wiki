@@ -12,7 +12,7 @@ BScript is a JavaScript-like language, with similar syntax, scoping rules and cl
 - Constants can only be declared outside of functions: `const PI = 3.14159;`
 - Variables can be global (outside of functions), local (in a function) or function parameters: `x := 42;`. Variable scope starts in the local function and travels out toward the global scope.
 
-= Functions
+# Functions
 - Define named functions via `def square(n) { return n * n; }`.
 - Code execution starts by running the `main` method.
 - Function can take other functions as a parameter, or return a function.
@@ -30,3 +30,11 @@ print(fx(5));
 ```
 will print `6`.
 
+# Control flow commands
+- `if(x) { ... } else { ... }` if statement works like you think it does. The `else` clause is optional.
+- BScript only has one type of loop: `while(x < 10) { ... }`
+- The `return <value>` statement always needs a value to return.
+
+# Other built-in commands
+- To delete from an array or map, use `del a[10]`. In this case it would delete the 10th element in the array. The array/map reference can be arbitrarily complex. For example: `del game.enemies()[4].inventory[5]`
+- See the BuiltinFunctions and BuiltinConstants pages for more info.
