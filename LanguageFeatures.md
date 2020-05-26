@@ -1,0 +1,32 @@
+BScript is a JavaScript-like language, with similar syntax, scoping rules and closures.
+
+= Literals
+
+- Basic types: numbers, strings, boolean, null. All numbers are floats but are cast to int if needed (array lookups, pixel coordinates, etc.)
+- Arrays: `[1, 'a']` Arrays can contain any other type. To append to an array, add an element to an index past the length of the array.
+- Maps: `{ "a": 1, "b": "c" }` Map keys are always strings. Map elements can be looked up by the `map["a"]` or `map.a` notation.
+- Functions: `x => x + 1` Functions are first-class types.
+
+= Constants and variables
+
+- Constants can only be declared outside of functions: `const PI = 3.14159;`
+- Variables can be global (outside of functions), local (in a function) or function parameters: `x := 42;`. Variable scope starts in the local function and travels out toward the global scope.
+
+= Functions
+- Define named functions via `def square(n) { return n * n; }`.
+- Code execution starts by running the `main` method.
+- Function can take other functions as a parameter, or return a function.
+- Functions can be declared in another function.
+- Anonymous functions are declared via: `x => x + 1` or `(x,y) => { return x + y; }`
+- Functions are evaluated in the context of their closure. For example:
+```
+def x() {
+   localVar := 1;
+   return b => localVar + b;
+}
+
+fx := x();
+print(fx(5));
+```
+will print `6`.
+
