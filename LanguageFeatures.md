@@ -15,7 +15,6 @@ BScript is a JavaScript-like language, with similar syntax, scoping rules and cl
 
 # Functions
 - Define named functions via `def square(n) { return n * n; }`.
-- Code execution starts by running the `main` method.
 - Function can take other functions as a parameter, or return a function.
 - Functions can be declared in another function.
 - Anonymous functions are declared via: `x => x + 1` or `(x,y) => { return x + y; }`
@@ -41,3 +40,10 @@ will print `6`.
 # Other built-in commands
 - To delete from an array or map, use `del a[10]`. In this case it would delete the 10th element in the array. The array/map reference can be arbitrarily complex. For example: `del game.enemies()[4].inventory[5]`
 - See the [BuiltinFunctions](BuiltinFunctions) and [BuiltinConstants](BuiltinConstants) pages for more info.
+
+# Program execution
+- Code execution starts by running the `main` method.
+- Your program can be a single .b file, or a single directory containing any number of .b files.
+- In the latter case, every file in the directory is parsed and joined to produce the program. 
+- When running code from directory, your code can `load` and `save` `map` type objects to/from files. Filenames must be a string with no path characters (`.`, `..`, `/`, `\` are not allowed)
+
