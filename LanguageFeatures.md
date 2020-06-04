@@ -35,6 +35,7 @@ player := {
    "isAlive": self => self.lives > 0,
    "lives": 3,
 };
+trace(player.isAlive());
 ```
 
 # Control flow commands
