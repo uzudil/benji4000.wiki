@@ -29,6 +29,13 @@ fx := x();
 print(fx(5));
 ```
 will print `6`.
+- map values can be functions that take a special first argument (usually called "self" or "this") that points to the map that contains them. For example: 
+```
+player := {
+   "isAlive": self => self.lives > 0,
+   "lives": 3,
+};
+```
 
 # Control flow commands
 - `if(x) { ... } else { ... }` if statement works like you think it does. The `else` clause is optional.
