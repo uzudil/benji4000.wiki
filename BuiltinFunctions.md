@@ -55,3 +55,7 @@ The following built-in functions are available for bscript to call:
 - `checkBoundingBoxes(int key, int x, int y, int x2, int y2)` Check if the rectangle given in the params overlaps any of the bounding boxes of type "key". Returns the index of the overlapped box, or -1 if none are matched.
 - `checkSpriteCollision(int spriteA, int spriteB)` Returns true if the two sprites overlap.
 
+## Audio
+Benji uses OpenAL for audio. I've tested it on a Mac, on other platforms you may need to install extra libs.
+- `makeSample(array)` Create a sample from the format: `frequency, length, frequency2, length2, etc`. Returns the sample.
+- `playSample(int channel, Sample sample)` Play the sample on one of the 8 channels.
