@@ -56,4 +56,8 @@ The following built-in functions are available for bscript to call:
 - `checkSpriteCollision(int spriteA, int spriteB)` Returns true if the two sprites overlap.
 
 ## Audio
-- `playSound(int channel, float frequency, float duration)` Play a [frequency](https://pages.mtu.edu/~suits/notefreqs.html) on one of the 4 channels (0-3) for a duration length of seconds.
+- `playSound(int channel, float frequency, float duration)` Play a [frequency](https://pages.mtu.edu/~suits/notefreqs.html) on one of the 4 channels (0-3) for a duration length of seconds. If the channel is paused it will buffer the sounds for later playback.
+- `pauseSound(int channel, boolean enabled)` - pause or resume playback
+- `loopSound(int channel, boolean enabled)` - loop any buffered and unplayed notes
+- `clearSound(int channel)` - remove any unplayed notes
+
