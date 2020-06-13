@@ -45,7 +45,7 @@ The following built-in functions are available for bscript to call:
 - `getImage(int x, int y, int x2, int y3)` Get a rectangular section of the screen. Returns an Image object (which is a map.)
 - `drawImage(int x, int y, Image image)` Draw a previously captured image somewhere else.
 - `setSprite(int index, Image[] images)` Create a sprite object from a list of images. Index is 0-7. The images all must be the same size.
-- `drawSprite(int x, int y, int index, int imageIndex, int flipX, int flipY)` Move the previously created sprite "index" to location x,y and show the "imageIndex" image from its list of images. Drawing a sprite does not require a clear or update video call. Sprites are draw on top of each other by their index order. FlipX and Y control mirroring the sprite.
+- `drawSprite(int x, int y, int index, int imageIndex, int flipX, int flipY)` Move the previously created sprite "index" to location x,y and show the "imageIndex" image from its list of images. Drawing a sprite does not require a clearVideo call. You should still call updateVideo in your main loop, however. Sprites are draw on top of each other by their index order. FlipX and Y control mirroring the sprite.
 
 ## Collision Detection
 - `addBoundingBox(int key, int x, int y, int x2, int y2)` Create a rectangular bounding area of type "key". Returns the index of the new bounding box.
