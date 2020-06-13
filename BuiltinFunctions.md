@@ -24,6 +24,7 @@ The following built-in functions are available for bscript to call:
 - `updateVideo()` update the video hardware. Usually called in the main loop of a game or demo
 - `clearVideo()` fill the entire screen with the current background color
 - `setBackground(color)` Set the default background color
+- `limitFps(fps)` by default video updates at 60 fps but you can use this function to change that.
 
 ## Graphics Primitives
 - `setPixel(int x, int y, int color)` Set a pixel at x,y to color in graphics modes
