@@ -21,7 +21,7 @@ The following built-in functions are available for bscript to call:
 
 # Graphics
 - `setVideoMode(int mode)` Set the video mode to 0,1,2 (0=text, 1=hires, 2=color modes)
-- `updateVideo()` update the video hardware. Usually called in the main loop of a game or demo
+- `updateVideo()` update the video hardware. Usually called in the main loop of a game or demo. This function also limits the rendering and execution threads to a constant frame rate.
 - `clearVideo()` fill the entire screen with the current background color
 - `setBackground(color)` Set the default background color
 - `limitFps(fps)` by default video updates at 60 fps but you can use this function to change that.
