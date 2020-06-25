@@ -6,6 +6,7 @@ The following built-in functions are available for bscript to call:
 - `len(array or string)` return the length of characters in a string or the length of an array
 - `keys(map)` return the array of keys in a map
 - `substr(string, from, length)` return a part of a string starting at "from" for "length" characters
+- `split(s, r)` split string s by r regex delimiter
 - `replace(string, old, new)` return a new string where substring "old" has been replaced with "new"
 - `debug()` print the current status of variables, call stack, etc. in text mode
 - `assert(a, b)` used to fail tests if `a != b`
