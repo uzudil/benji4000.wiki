@@ -49,6 +49,9 @@ trace(player.isAlive());
 - To delete from an array or map, use `del a[10]`. In this case it would delete the 10th element in the array. The array/map reference can be arbitrarily complex. For example: `del game.enemies()[4].inventory[5]`
 - See the [BuiltinFunctions](BuiltinFunctions) and [BuiltinConstants](BuiltinConstants) pages for more info.
 - `# this is a comment` Comments are allowed anywhere except inside literals (this may change soon.)
+- Bscript programs can use the following [built-in functions](https://github.com/uzudil/bscript/blob/main/bscript/stdlib.go):
+   - Array functions: array_map, array_join, array_filter, array_find, array_find_index, array_foreach, choose, basic_sort, basic_sort_copy, array_reverse, array_reduce, array_remove, copy_array, array_times, array_concat, array_flatten
+   - Other functions: copy_map, roll, normalize, endsWith, startsWith, asPercent, range, pow
 
 # Program execution
 - Code execution starts by running the `main` method.
