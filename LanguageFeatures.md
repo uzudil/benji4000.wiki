@@ -39,10 +39,10 @@ trace(player.isAlive());
 ```
 
 # Control flow commands
-- `if(x) { ... } else { ... }` if statement works like you think it does. The `else` clause is optional.
+- `if(x) { ... } if else(y) { ... } else { ... }` if statement works like you think it does. The `else` clause is optional.
 - BScript only has one type of loop: `while(x < 10) { ... }`
 - Both `if` and `while` support the following conditional operations: `=`, `!=`, `<`, `<=`, `>`, `>=`.
-- More complex boolean logic can be expressed with and: `&&` and or `||` operators.
+- More complex boolean logic can be expressed with and: `&&` and or `||` operators. (These use short-circuit evaluation.)
 - The `return <value>` statement always needs a value to return.
 
 # Other built-in commands
